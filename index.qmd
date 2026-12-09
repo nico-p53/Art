@@ -1,0 +1,9 @@
+---
+title: "Nico's Prints"
+---
+
+Yay I made a website for my art!
+
+[Browse the gallery](gallery.qmd){.btn .btn-dark} [See the series](series.qmd){.btn .btn-outline-dark}
+
+![](imgs/placeholder.svg){fig-alt="Featured artwork"}

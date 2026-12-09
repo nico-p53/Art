@@ -1,0 +1,15 @@
+---
+title: "Wa"
+date: 2026-12-08
+description: "A short line about what this series explores."
+image: ../imgs/placeholder.svg
+categories: [linocut]
+---
+
+Write a few sentences about the series here.
+
+::: {.gallery}
+![Hidden Lake](../imgs/placeholder.svg){group="first-series"}
+
+![Heavens Peak](../imgs/placeholder.svg){group="first-series"}
+:::

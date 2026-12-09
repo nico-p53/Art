@@ -1,0 +1,13 @@
+---
+title: "Gallery"
+---
+
+Click any image to see it larger. Put your image files in the `imgs` folder and add one line per piece below.
+
+::: {.gallery}
+![Hidden Lake, 2024](imgs/placeholder.svg){group="gallery" fig-alt="Untitled 1"}
+
+![Untitled 2, 2026](imgs/placeholder.svg){group="gallery" fig-alt="Untitled 2"}
+
+![Untitled 3, 2026](imgs/placeholder.svg){group="gallery" fig-alt="Untitled 3"}
+:::
