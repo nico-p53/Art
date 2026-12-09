@@ -1,0 +1,51 @@
+[
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "Hello! My name is Nico, and I’m a linocut artist based out of Ithaca, New York. This site allows me to share my art and provide information for those who want to purchase pieces.\nAll items shown are available for purchase. Prices are negotiable, with paper products ranging from $3-15 and clothing ranging from $25-50+. I try to make every piece personalized, so please reach out if interested and lets chat!\nContact: nicolinacpiccolo@gmail.com\nInstagram: @nicoartwoohoo"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Nico’s Prints",
+    "section": "",
+    "text": "Yay I made a website for my art!\nBrowse the gallery See the series"
+  },
+  {
+    "objectID": "series/Yose.html",
+    "href": "series/Yose.html",
+    "title": "Yose",
+    "section": "",
+    "text": "Write a few sentences about the series here.\n\n\n\n\nHidden Lake\n\n\n\n\n\nHeavens Peak"
+  },
+  {
+    "objectID": "series/Wa.html",
+    "href": "series/Wa.html",
+    "title": "Wa",
+    "section": "",
+    "text": "Write a few sentences about the series here.\n\n\n\n\nHidden Lake\n\n\n\n\n\nHeavens Peak"
+  },
+  {
+    "objectID": "series/Glacier.html",
+    "href": "series/Glacier.html",
+    "title": "Glacier Collection",
+    "section": "",
+    "text": "Write a few sentences about the series here.\n\n\n\n\nHidden Lake"
+  },
+  {
+    "objectID": "series.html",
+    "href": "series.html",
+    "title": "Series",
+    "section": "",
+    "text": "Wa\n\n\n\nlinocut\n\n\n\nA short line about what this series explores.\n\n\n\nDec 8, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nGlacier Collection\n\n\n\nlinocut\n\n\n\nA short line about what this series explores.\n\n\n\nDec 8, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nYose\n\n\n\nlinocut\n\n\n\nA short line about what this series explores.\n\n\n\nDec 8, 2026\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "gallery.html",
+    "href": "gallery.html",
+    "title": "Gallery",
+    "section": "",
+    "text": "Click any image to see it larger. Put your image files in the imgs folder and add one line per piece below.\n\n\n\n\nHidden Lake, 2024\n\n\n\n\n\nUntitled 2, 2026\n\n\n\n\n\nUntitled 3, 2026"
+  }
+]

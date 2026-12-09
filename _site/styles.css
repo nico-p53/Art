@@ -1,1 +1,13 @@
-/* css styles */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+}
+.gallery figure, .gallery p { margin: 0; }
+.gallery img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 4px;
+}
+.gallery figcaption { font-size: 0.85rem; color: #666; }
