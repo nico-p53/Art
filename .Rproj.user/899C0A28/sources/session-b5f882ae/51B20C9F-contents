@@ -1,0 +1,13 @@
+---
+title: "Glacier Collection"
+date: 2026-12-08
+description: "A short line about what this series explores."
+image: ../imgs/placeholder.svg
+categories: [linocut]
+---
+
+Write a few sentences about the series here.
+
+::: gallery
+![Hidden Lake](/Website/web_elements/imgs/hidden_lake.HEIC){group="first-series"}
+:::

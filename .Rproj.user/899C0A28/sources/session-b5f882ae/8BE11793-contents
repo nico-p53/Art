@@ -1,0 +1,9 @@
+---
+title: "Series"
+listing:
+  contents: series
+  type: grid
+  sort: "date desc"
+  categories: true
+  fields: [image, title, date, description, categories]
+---
